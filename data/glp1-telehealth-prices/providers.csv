@@ -1,0 +1,31 @@
+provider,website,sells_compounded_glp1,fee_structure,semaglutide_month_to_month_usd,semaglutide_longest_plan_usd_month,longest_plan_months,tirzepatide_month_to_month_usd,required_membership_usd_month,per_visit_usd,same_price_every_dose,bills_every_28_days,advertised_from_price_is_longest_plan,brand_name_glp1_offered,pharmacy_named,prices_public,checked_date,note
+Calibrate,joincalibrate.com,n,membership_plus_medication,,,,,199,,,,,y,n,y,2026-09-25,states it does not prescribe compounded GLP-1s; no compounded semaglutide or tirzepatide listed
+Eden,tryeden.com,y,all_in,99,,,129,,,y,,,y,y,y,2026-09-25,
+Form Health,formhealth.co,n,membership_plus_medication,,,,,299,,,,,y,n,y,2026-09-25,no compounded semaglutide or tirzepatide listed
+Found,joinfound.com,y,all_in,289,169,12,359,,,y,y,y,y,y,y,2026-09-25,
+Fridays,joinfridays.com,y,all_in,249,150,12,359,,,,,y,y,y,y,2026-09-25,two price blocks on its pricing page differ and its promotion banner changed between two loads; month-to-month figures used
+Henry Meds,henrymeds.com,y,all_in,297,197,12,,,,,,,n,y,y,2026-09-25,"tirzepatide: oral tablets, 3-month supply; prices from its programs page dated 2025-12-03; multi-month terms must be paid in full if cancelled"
+Hims & Hers,hims.com,n,membership_plus_medication,,,,,149,,,,,y,n,y,2026-09-25,no compounded semaglutide or tirzepatide listed
+Hone Health,honehealth.com,n,membership_plus_medication,,,,,155,,,,,n,n,y,2026-09-25,no compounded semaglutide or tirzepatide listed; compounded liraglutide only
+Ivim Health,ivimhealth.com,y,membership_plus_medication,,149.99,6,,74.99,,,,,y,n,y,2026-09-25,semaglutide: only 6-month prices published; a product page says 149 a month while its homepage shows 75 a month on a 6-month plan; programs cannot be cancelled once started
+Knownwell,knownwell.co,n,pay_per_visit,,,,,,299,,,,y,n,y,2026-09-25,first weight-management visit; follow-ups 149; no compounded semaglutide or tirzepatide listed
+Lttl,lttl.com,y,all_in,99,89,12,149,,,y,y,y,n,n,y,2026-09-25,
+Measured,trymeasured.com,y,all_in,199,119,12,299,,,,,y,y,n,y,2026-09-25,brand-name membership shown as 99 on some pages and 49 on others
+Medvi,medvi.org,y,all_in,299,,,,,,,,,y,y,y,2026-09-25,tirzepatide: pages disagree on the price; its tirzepatide landing page and FAQ give different prices
+Mochi Health,joinmochi.com,y,membership_plus_medication,139,109,12,169,79,,n,,,y,n,y,2026-09-25,"semaglutide medication 60 to 189 by dose, tirzepatide 90 to 199, plus the membership; a prepaid 12-month membership is 49 a month"
+Noom Med,noom.com,y,all_in,,,,,,,,,,y,n,y,2026-09-25,semaglutide: microdose program only
+OrderlyMeds,orderlymeds.com,y,all_in,149,,,299,,,y,,,y,y,y,2026-09-25,its FAQ gives a lower tirzepatide price than its pricing page; pricing page used
+Remedy Meds,remedymeds.com,y,all_in,,,,,,,,y,,y,n,n,2026-09-25,semaglutide: prices shown only after a quiz
+Ro,ro.co,n,membership_plus_medication,,,,,149,,,,,y,n,y,2026-09-25,no compounded semaglutide or tirzepatide listed
+WeightWatchers Clinic,weightwatchers.com,n,membership_plus_medication,,,,,84,,,,,y,n,y,2026-09-25,membership on a 6-month plan; 74 on a 12-month plan; no compounded semaglutide or tirzepatide listed
+Tyde Wellness,tydewellness.com,y,all_in,249,113,6,349,,,y,,y,n,y,y,2026-09-25,
+Lemonaid Health,lemonaidhealth.com,y,membership_plus_medication,348,298,3,348,49,,y,,,y,n,y,2026-09-25,
+Alloy,myalloy.com,y,membership_plus_medication,169,,,199,99,,,,,y,n,y,2026-09-25,
+Cora Health,trycora.io,y,all_in,175,99,12,225,,,y,,y,n,y,y,2026-09-25,
+Coby Health,cobyhealth.com,y,all_in,159,99,6,239,,,n,,,n,n,y,2026-09-25,"semaglutide 159 to 249 by dose, tirzepatide 239 to 439"
+GoodRx Care Direct,goodrx.com,n,membership_plus_medication,,,,,39,,,,,y,n,y,2026-09-25,no compounded semaglutide or tirzepatide listed
+Walgreens,walgreens.com,n,pay_per_visit,,,,,,49,,,,y,n,y,2026-09-25,no compounded semaglutide or tirzepatide listed
+Sesame,sesamecare.com,n,membership_plus_medication,,,,,99,,,y,,y,n,y,2026-09-25,no compounded semaglutide or tirzepatide listed
+Amazon One Medical,health.amazon.com,n,pay_per_visit,,,,,,39,,,,y,n,y,2026-09-25,message visit; video visit 59; states its providers will not prescribe compounded GLP-1s; no compounded semaglutide or tirzepatide listed
+NexLife,nexlife.us,y,all_in,139,119,12,169,,,y,,y,n,y,y,2026-09-25,
+Trimi,trytrimi.com,y,all_in,175,99,12,235,,,y,,y,n,y,y,2026-09-25,multi-month terms are billed upfront for the full term

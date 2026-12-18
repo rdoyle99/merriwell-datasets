@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these datasets, cite Merriwell Research and link the corresponding study URL on https://merriwellresearch.com."
+title: "Merriwell Research: Open Study & Benchmark Datasets"
+type: dataset
+authors:
+  - name: "Merriwell Research"
+    website: "https://merriwellresearch.com"
+date-released: "2026-09-25"
+url: "https://merriwellresearch.com/data"
+repository-code: "https://github.com/rdoyle99/merriwell-datasets"
+license: CC-BY-4.0

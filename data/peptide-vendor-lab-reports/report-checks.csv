@@ -1,0 +1,4 @@
+check,vendors,active_vendors,vendors_pct
+Lets a buyer match a lot number to its report,15,23,65.2
+Names an outside lab on its reports,20,23,87.0
+Claims a test on the product page that its reports do not show,6,23,26.1

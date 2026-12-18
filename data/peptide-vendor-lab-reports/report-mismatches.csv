@@ -1,0 +1,9 @@
+mismatch,vendors,active_vendors,vendors_pct
+Posts a report for a different size or product,2,23,8.7
+Posts a report naming another company as the client,4,23,17.4
+Posts a report whose lot field holds a vial cap color or a CAS number,4,23,17.4
+Uses one lot number for different compounds,2,23,8.7
+Posts a report on its own letterhead with no lab named,2,23,8.7
+Posts a report with dates out of order or not matching the listing,3,23,13.0
+Lists one lot number twice with different results,1,23,4.3
+At least one of the mismatches above,14,23,60.9
